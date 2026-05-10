@@ -1,0 +1,7 @@
+Scenario,Recommended R,Likelihood,Predictive,Smoothing,Decoding,Dwell
+"Heavier tail (K = 2, long dwell, easy overlap)",25,0.97,0.93,1,1,1
+"Heavier tail (K = 2, long dwell, hard overlap)",25,1,1,1,0.87,1
+"Heavier tail (K = 2, long dwell, moderate overlap)",25,1,1,1,1,1
+"Light tail (K = 2, moderate dwell, easy overlap)",12,1,1,1,1,1
+"Light tail (K = 2, moderate dwell, hard overlap)",12,1,1,1,1,1
+"Light tail (K = 2, moderate dwell, moderate overlap)",12,1,1,1,1,1

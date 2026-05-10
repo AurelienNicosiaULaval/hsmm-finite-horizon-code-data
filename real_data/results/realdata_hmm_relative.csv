@@ -1,0 +1,2 @@
+"model_label","r","state_size","abs_loglik_gap_per_obs","mean_filter_tv","max_filter_tv","mean_smooth_tv","max_smooth_tv","decode_disagreement","occupancy_mae","dwell_mean_mae","step_mean_mae","angle_kappa_mae","elapsed_seconds","speedup_vs_benchmark","delta_state1","delta_state2","delta_max"
+"HMM",1,2,0.0156750821969158,0.0978734737980651,0.750529000847692,0.0990382338901272,0.895557630280977,0.111111111111111,0.0981906333333848,1.31296976523865,0.0497424000970544,0.302837204249061,7.07518911361694,13.7771497586527,NA,NA,NA

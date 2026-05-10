@@ -1,0 +1,9 @@
+Scenario,Family,Persistence,Overlap,K,Emission probabilities,Dwell means
+finite_K2_moderate_moderate,finite,moderate,moderate,2,"0.30, 0.70","3.50, 3.70"
+light_K2_moderate_moderate,light,moderate,moderate,2,"0.30, 0.70","3.50, 4.50"
+heavy_K2_long_moderate,heavy,long,moderate,2,"0.30, 0.70","6.50, 7.50"
+light_K3_moderate_moderate,light,moderate,moderate,3,"0.25, 0.50, 0.75","3.00, 4.00, 5.00"
+light_K2_moderate_easy,light,moderate,easy,2,"0.15, 0.85","3.50, 4.50"
+light_K2_moderate_hard,light,moderate,hard,2,"0.45, 0.55","3.50, 4.50"
+heavy_K2_long_easy,heavy,long,easy,2,"0.15, 0.85","6.50, 7.50"
+heavy_K2_long_hard,heavy,long,hard,2,"0.45, 0.55","6.50, 7.50"

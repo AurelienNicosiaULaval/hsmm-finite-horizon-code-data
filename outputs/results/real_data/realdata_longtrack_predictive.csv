@@ -1,0 +1,11 @@
+"model_label","model_type","r","predictive_log_score_per_obs"
+"HMM","hmm",NA,-1.34694325582033
+"Reference R=48","hsmm",48,-1.32984804287683
+"Refit R=4","hsmm",4,-1.28687348904593
+"Refit R=6","hsmm",6,-1.37639852466092
+"Refit R=8","hsmm",8,-1.37788706440981
+"Refit R=12","hsmm",12,-1.33852297798602
+"Refit R=16","hsmm",16,-1.33465023010129
+"Refit R=24","hsmm",24,-1.33001459665405
+"Refit R=32","hsmm",32,-1.32989188433059
+"Refit R=48","hsmm",48,-1.32975607579805

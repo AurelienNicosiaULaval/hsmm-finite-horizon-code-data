@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Simulation design used in the numerical study. The exact finite-horizon layer is deterministic; the remaining layers are Monte Carlo studies with the listed replication counts.}
+\label{tab:simulation_design}
+\scriptsize
+\begin{tabularx}{\textwidth}{p{0.24\textwidth}p{0.18\textwidth}p{0.16\textwidth}Xp{0.13\textwidth}}
+\toprule
+Module & Model settings & Separation & Metrics & Replications \\
+\midrule
+Exact finite-horizon comparison & finite, light, and heavier dwell laws; $K=2,3$ & moderate overlap & exact hidden and observed TV; three upper bounds & exact enumeration \\
+Discrete practical perturbation & light and heavier dwell laws; $K=2$ & easy, moderate, hard & likelihood, filtering, smoothing, decoding, runtime & 80 \\
+Continuous-emission stress test & light and heavier dwell laws; $K=2$ & easy, moderate, hard & likelihood, predictive score, smoothing, decoding, dwell error, runtime & 60 \\
+Estimation stability & light and heavier dwell laws; $K=2$ & moderate, hard & log-likelihood loss, occupancy, dwell error, decoding, fit time & 24 at lengths 100 and 160 \\
+\bottomrule
+\end{tabularx}
+\end{table}

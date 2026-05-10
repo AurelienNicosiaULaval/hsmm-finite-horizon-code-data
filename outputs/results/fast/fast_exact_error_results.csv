@@ -1,0 +1,7 @@
+scenario_id,scenario_label,family,persistence,overlap,k,method,r,horizon,hidden_tv,observed_tv,delta_max,segment_bound,embedded_bound,coarse_bound
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,2,8.673617379884035e-19,0,0.46336733209921493,0.3755736361211873,0.705791198966149,0.9267346641984299
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,3,4.553649124439119e-18,0,0.46336733209921493,0.4368037516810749,1.0586867984492234,1.3901019962976449
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,4,0,0,0.46336733209921493,0.5239581235077374,1.411582397932298,1.8534693283968597
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,5,0.3528955994830745,0.09187020838264684,0.46336733209921493,0.7282049842609916,1.7644779974153724,2.3168366604960746
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,6,0.37557363612118727,0.09298840634863097,0.46336733209921493,0.7778401273731981,2.117373596898447,2.7802039925952897
+light_K2_moderate_moderate,"Light tail (K = 2, moderate dwell, moderate overlap)",light,moderate,moderate,2,glued,4,7,0.4368037516810748,0.09752642181393102,0.46336733209921493,0.868367962243418,2.4702691963815213,3.2435713246945044

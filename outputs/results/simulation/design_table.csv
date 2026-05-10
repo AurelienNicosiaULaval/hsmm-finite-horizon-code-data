@@ -1,0 +1,5 @@
+Module,Family,Persistence,Overlap,K,Metrics,Replications
+Exact finite-horizon comparison,"Finite, light, heavier",Moderate and long,Moderate,2 and 3,"Exact hidden and observed TV; segment-start, embedded-chain, and coarse bounds",Exact enumeration
+Discrete practical perturbation,"Light, heavier",Moderate or long,"Easy, moderate, hard",2,"Log-likelihood, filtering, smoothing, decoding, runtime",80
+Continuous-emission stress test,"Light, heavier",Moderate or long,"Easy, moderate, hard",2,"Log-likelihood, predictive score, smoothing, decoding, dwell error, runtime",60
+Estimation stability,"Light, heavier",Moderate or long,"Moderate, hard",2,"Exact log-likelihood loss, occupancy, dwell error, decoding, fit time","24 at lengths 100, 160"

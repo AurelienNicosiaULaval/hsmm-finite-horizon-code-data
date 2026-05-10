@@ -1,0 +1,7 @@
+quick_mode: FALSE
+practical_seed: 20260420
+estimation_seed: 20260421
+continuous_practical_seed: 20260422
+results_dir: simulation/results
+figures_dir: csda_submission_package_final/figures
+generated_dir: csda_submission_package_final/generated

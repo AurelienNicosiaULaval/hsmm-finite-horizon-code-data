@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Benchmark-relative summaries for the continuous-emission buffalo analysis, using the training-fitted exact HSMM reference evaluated on the full benchmark window. The recommended truncation is the smallest fixed-parameter truncation for which the segment-start bound at horizon 36 falls below the illustrative tolerance 0.05.}
+\label{tab:realdata_summary}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Model & $R$ & state size & log-likelihood gap / obs. & mean smoothing TV & decoding disagreement \\
+\midrule
+HMM baseline & -- & 2 & 0.0157 & 0.0990 & 0.111
+\\
+Fixed-parameter truncation & 24 & 48 & 0.0000185 & 0.000126 & 0
+\\
+Refit truncation & 24 & 48 & 0.0144 & 0.118 & 0.128
+\\
+\bottomrule
+\end{tabular}
+}
+\end{table}

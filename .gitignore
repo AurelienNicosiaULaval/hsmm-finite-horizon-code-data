@@ -1,0 +1,17 @@
+.DS_Store
+._*
+__MACOSX/
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*~
+*.bak
+simulation/results/cache/
+real_data/results/cache/

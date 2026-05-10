@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code-and-data package, please cite the associated manuscript."
+title: "How Large Should an Augmented HMM Approximation Be? Finite-Horizon Error Control for Hidden Semi-Markov Models: code and data package"
+version: "1.0.0"
+date-released: "2026-05-10"
+authors:
+  - family-names: "Nicosia"
+    given-names: "Aurélien"
+    affiliation: "Université Laval"
+repository-code: "https://github.com/AurelienNicosiaULaval/hsmm-finite-horizon-code-data"

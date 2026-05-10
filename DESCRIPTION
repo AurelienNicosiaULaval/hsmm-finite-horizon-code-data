@@ -1,0 +1,20 @@
+Type: Project
+Package: hsmmHmmApproximation
+Title: Finite-State HMM Approximations to Hidden Semi-Markov Models
+Version: 0.0.0.9000
+Authors@R: person("Project", "Contributors", role = c("aut", "cre"))
+Description: Research compendium for a statistical methodology paper on finite-state HMM approximations to hidden semi-Markov models.
+Depends:
+    R (>= 4.4.0)
+Imports:
+    circular,
+    ctmm,
+    dplyr,
+    ggplot2,
+    patchwork,
+    purrr,
+    readr,
+    tibble,
+    tidyr
+SystemRequirements: LaTeX distribution with latexmk
+Encoding: UTF-8

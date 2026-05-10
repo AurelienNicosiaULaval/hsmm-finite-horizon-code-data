@@ -1,0 +1,22 @@
+Data choice note
+
+- Dataset: the African buffalo GPS data distributed with `ctmm`, with provenance documented by Getz et al. (2007) and Cross et al. (2016).
+- Why this dataset fits the paper:
+  - it is real animal movement telemetry, not a toy example
+  - state persistence is scientifically meaningful for movement behaviour
+  - the sampling is close to regular on a substantial contiguous block
+  - the track is long enough to study approximation stability across truncation levels
+  - the data remain computationally manageable for an exact finite-horizon HSMM benchmark on a reduced analysis window
+- Selected series:
+  - animal: Cilla
+  - source block: the longest nearly hourly contiguous block in the track
+  - benchmark window: the first 180 derived movement observations
+  - holdout block: the final 36 observations of that benchmark window
+  - exact benchmark fit: carried out on the first 144 observations of that window, then evaluated on the full benchmark window
+  - full regular block: retained for a refit-only continuous sensitivity analysis without an exact benchmark
+- Main modeling choice:
+  - the paper now uses continuous emissions in the main application, with Gamma step lengths and von Mises turning angles
+  - the earlier categorical discretization is retained only as a bounded-emission companion check in the supplement
+- Why not the full regular block or the longer Toni block:
+  - repeated exact benchmark fitting at those horizons was substantially more expensive
+  - the reduced Cilla window preserves a genuine real-data sequence while keeping the benchmark-versus-approximation comparison feasible and reproducible

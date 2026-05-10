@@ -1,0 +1,6 @@
+"model_label","r","predictive_log_score_per_obs"
+"Reference R=32",32,-1.18255958585245
+"Refit R=8",8,-1.19462837875795
+"Refit R=16",16,-1.13057730873864
+"Refit R=24",24,-1.13033938908285
+"Refit R=32",32,-1.13033665641561

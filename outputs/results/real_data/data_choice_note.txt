@@ -1,0 +1,10 @@
+Buffalo case-study note
+
+Dataset: ctmm::buffalo (animal: Cilla).
+Selected block: 791 fixes from 2005-07-14 08:34:00 UTC to 2005-08-16 06:30:00 UTC.
+Benchmark block: 180 derived movement observations, with 144 for fitting and 36 in the terminal holdout block.
+Full regular block for refit-only sensitivity: 789 derived movement observations.
+Continuous main analysis uses Gamma step lengths and von Mises turning angles with a fixed positive offset of 1e-04 km applied to the 2 zero-step observations.
+Recommended truncation from the occupation-weighted bound at horizon 36: R = 24.
+The categorical discretized analysis was retained as a supplementary bounded-emission sensitivity check with recommended R = 24.
+A supplementary K = 3 continuous-emission sensitivity analysis was fitted on the full regular block with truncation levels 8, 16, 24, and 32, using R = 32 as the refit-only reference.

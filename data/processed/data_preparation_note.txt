@@ -1,0 +1,8 @@
+Buffalo data preparation
+
+Source: ctmm::buffalo, loaded from the R package ctmm.
+Animal id: Cilla
+Selected fixes: 791
+Benchmark movement observations: 180
+Full regular movement observations: 789
+Processed output directory: data/processed
